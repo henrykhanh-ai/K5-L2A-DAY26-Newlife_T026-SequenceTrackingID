@@ -15,5 +15,9 @@
 | 1 | Khánh → Loan | 5 | Pedestrian bên trái (x≈22,1, y≈8,0) | Khối lơ lửng: đáy z −1,48 m, các khối khác cùng frame khoảng −1,76 m | Chưa sửa trong p1 (Phase 1 đã khóa) |
 | 1 | Khánh → Loan | 6 | Car gần (x≈16,0, y≈6,2) | Dài 4,20 m, lệch với 3,49–3,61 m của cùng xe ở các frame 5, 7, 8, 9 | Chưa sửa trong p1 (Phase 1 đã khóa) |
 | 1 | Khánh → Loan | 4 (gối) | Pedestrian (x≈12,7, y≈−8,3) và Car (x≈40,2, y≈5,9) | Loan có gán, bản Khánh không có; Khánh xem lại: Loan đúng cả hai, bản Khánh thiếu 2 vật | Đã sửa ở Phase 2 (`nop_bai/p2/1.json`); p1 giữ nguyên vì đã khóa |
-| 2 | Khánh → Loan | 5 | Pedestrian (x≈22,1, y≈8,0) | Khối bị lơ lửng (Khánh báo) | Chưa xác nhận đã sửa |
-| 2 | Khánh → Loan | 6 | Car gần (x≈16,0) | Dài 4,20 m, các frame khác khoảng 3,5 m (Khánh báo) | Chưa xác nhận đã sửa |
+| 2 | Khánh → Loan | 5 | Pedestrian gid 6 (x≈22,1, y≈8,0) | Khối bị lơ lửng (Khánh báo) | Đã sửa trên CVAT: hạ khối 0,18 m, đáy z ≈ −1,67 m, giữ kích thước |
+| 2 | Khánh → Loan | 6 | Car gid 2 (x≈16,0) | Dài 4,20 m, các frame khác khoảng 3,5 m (Khánh báo) | Đã sửa trên CVAT: f6 = 3,49 × 1,65 × 1,49 m; Loan báo đã thống nhất f4–9 theo f5 |
+| 2 | Nhóm (E01) → Loan | 4–9 | Van gid 15 | Kích thước chưa theo E01 | Đã sửa trên CVAT: 4,61 × 2,10 × 2,00 m ở f4–9 |
+| 2 | An → Loan | 5–9 | Pedestrian C02, gid 11 | An báo Loan chưa gán | Chưa đủ bằng chứng LiDAR để kết luận; chưa sửa |
+| 2 | An → Loan | 4–9 | Car đậu xa, gid 19 (x≈31,9, y≈6,3) | An báo Loan chưa gán | Chưa đủ bằng chứng LiDAR để kết luận; chưa sửa |
+| 2 | An → Loan | 8–9 | Car gid 18 | An báo chỉ còn khoảng 5–6 điểm LiDAR | Chưa đủ bằng chứng LiDAR để kết luận; giữ nguyên |
