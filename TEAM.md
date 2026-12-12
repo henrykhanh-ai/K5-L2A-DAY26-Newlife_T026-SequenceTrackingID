@@ -2,9 +2,9 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Tên nhóm: Newlife_T026
+- Lớp / Level: L2A
+- Repo nhóm: [`K5-L2A-DAY26-Newlife_T026-SequenceTrackingID`](https://github.com/henrykhanh-ai/K5-L2A-DAY26-Newlife_T026-SequenceTrackingID)
 
 ## Thành viên
 
@@ -12,25 +12,39 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
-
-*(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
+|   1 | Nguyễn Duy Khánh | 2A202603055 | 285175598+henrykhanh-ai@users.noreply.github.com | 0–4 | Trưởng nhóm |
+|   2 | Lê Ngọc Bích Loan | 2A202603070 | 190010584+panii273@users.noreply.github.com | 4–9 | Giữ guideline |
+|   3 | Nguyễn Thị Thúy An | 2A202603094 | 236198439+nguyenthithuyan091005-svg@users.noreply.github.com | 9–15 | Giữ sổ ID |
+|   4 | Nguyễn Việt Quân | 2A202603035 | 120767552+JakeNguyen99@users.noreply.github.com | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
 
 ## Cá nhân
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
+Báo cáo riêng của từng thành viên nằm trong `report/team/`.
 
-```text
-report/team/<MSSV>_<HoTen>.md
-```
+### NguyenDuyKhanh-2A202603055
 
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
+- **STT & khúc phụ trách:** 1, frame 0–4
+- **Vai trò:** Trưởng nhóm
+- **Phần việc cụ thể:** ...
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, báo cáo `report/team/2A202603055_NguyenDuyKhanh.md`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
-### <HoVaTen>-<MSSV>
+### LeNgocBichLoan-2A202603070
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khúc phụ trách:** 2, frame 4–9
+- **Vai trò:** Giữ guideline
+- **Phần việc cụ thể:** ...
+- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, báo cáo `report/team/2A202603070_LeNgocBichLoan.md`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### NguyenThiThuyAn-2A202603094
+
+- **STT & khúc phụ trách:** 3, frame 9–15
+- **Vai trò:** Giữ sổ ID
+- **Phần việc cụ thể:** ...
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, báo cáo `report/team/2A202603094_NguyenThiThuyAn.md`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### NguyenVietQuan-2A202603035
+
+- **STT & khúc phụ trách:** 4, frame 15–24
+- **Vai trò:** QC (kiêm viết báo cáo & kiểm hướng/kích thước)
+- **Phần việc cụ thể:** ...
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, báo cáo `report/team/2A202603035_NguyenVietQuan.md`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
