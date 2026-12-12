@@ -15,3 +15,5 @@
 | 1 | Khánh → Loan | 5 | Pedestrian bên trái (x≈22,1, y≈8,0) | Khối lơ lửng: đáy z −1,48 m, các khối khác cùng frame khoảng −1,76 m | Chưa sửa trong p1 (Phase 1 đã khóa) |
 | 1 | Khánh → Loan | 6 | Car gần (x≈16,0, y≈6,2) | Dài 4,20 m, lệch với 3,49–3,61 m của cùng xe ở các frame 5, 7, 8, 9 | Chưa sửa trong p1 (Phase 1 đã khóa) |
 | 1 | Khánh → Loan | 4 (gối) | Pedestrian (x≈12,7, y≈−8,3) và Car (x≈40,2, y≈5,9) | Loan có gán, bản Khánh không có; Khánh xem lại: Loan đúng cả hai, bản Khánh thiếu 2 vật | Chưa sửa trong p1 (Phase 1 đã khóa) |
+| 2 | Khánh → Loan | 5 | Pedestrian (x≈22,1, y≈8,0) | Khối bị lơ lửng (Khánh báo) | Chưa xác nhận đã sửa |
+| 2 | Khánh → Loan | 6 | Car gần (x≈16,0) | Dài 4,20 m, các frame khác khoảng 3,5 m (Khánh báo) | Chưa xác nhận đã sửa |
