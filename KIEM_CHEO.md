@@ -12,3 +12,6 @@
 | 1 | Loan → An | 9 (gối) | Đối chiếu bản Loan và An | Bản 6c160949: xem kích thước, yaw, C04, C05; không ghi nhận lỗi cần sửa thêm (Loan tự kiểm trên CVAT) | Không yêu cầu sửa thêm |
 | 1 | Loan → An | 9–15 | Toàn bộ khối trong khúc | Bản 6c160949: xem camera và LiDAR, thiếu/thừa/trùng, class, điều kiện gán, độ ôm, đáy, thuộc tính, C03, E05, cao độ f14–15; không ghi nhận lỗi cần sửa thêm (Loan tự kiểm trên CVAT) | Không yêu cầu sửa thêm |
 | 1 | Loan → An | 15 | Pedestrian, vật đứng sát, Van, Car đậu xa | Bản 6c160949: xem E01–E05 và các vật đứng sát nhau; không ghi nhận lỗi cần sửa thêm (Loan tự kiểm trên CVAT) | Không yêu cầu sửa thêm |
+| 1 | Khánh → Loan | 5 | Pedestrian bên trái (x≈22,1, y≈8,0) | Khối lơ lửng: đáy z −1,48 m, các khối khác cùng frame khoảng −1,76 m | Chưa sửa trong p1 (Phase 1 đã khóa) |
+| 1 | Khánh → Loan | 6 | Car gần (x≈16,0, y≈6,2) | Dài 4,20 m, lệch với 3,49–3,61 m của cùng xe ở các frame 5, 7, 8, 9 | Chưa sửa trong p1 (Phase 1 đã khóa) |
+| 1 | Khánh → Loan | 4 (gối) | Pedestrian (x≈12,7, y≈−8,3) và Car (x≈40,2, y≈5,9) | Loan có gán, bản Khánh không có; Khánh xem lại: Loan đúng cả hai, bản Khánh thiếu 2 vật | Chưa sửa trong p1 (Phase 1 đã khóa) |
