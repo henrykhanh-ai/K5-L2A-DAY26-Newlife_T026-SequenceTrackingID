@@ -25,14 +25,14 @@ Báo cáo riêng của từng thành viên nằm trong `report/team/`.
 
 - **STT & khúc phụ trách:** 1, frame 0–4
 - **Vai trò:** Trưởng nhóm
-- **Phần việc cụ thể:** ...
+- **Phần việc cụ thể:** Phụ trách phân công công việc, quản lý GitHub, tổng hợp và ghép dữ liệu của các thành viên, đồng thời trực tiếp gán cuboid và tracking từ frame 0 đến frame 4.
 - **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, báo cáo `report/team/2A202603055_NguyenDuyKhanh.md`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
 ### LeNgocBichLoan-2A202603070
 
 - **STT & khúc phụ trách:** 2, frame 4–9
 - **Vai trò:** Giữ guideline
-- **Phần việc cụ thể:** ...
+- **Phần việc cụ thể:** Phụ trách giữ guideline, hiệu chỉnh frame 0 và 12, gán Cuboid dạng Shape frame 4–9, bàn giao bản gốc 107 Shape đã khóa lúc 18:43, tổng hợp và cập nhật QUYET_DINH.md gồm 21 quyết định. Phụ trách kiểm chéo khúc An frame 9–15, đối chiếu frame gối 9 và thực hiện Tracking Phase 2 theo STT 2 khi nhóm khóa Phase 1.
 - **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, báo cáo `report/team/2A202603070_LeNgocBichLoan.md`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
 ### NguyenThiThuyAn-2A202603094
