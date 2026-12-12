@@ -26,7 +26,7 @@
 
 - **Kiểm chéo & sửa lỗi:**
   - Kiểm An, frame 9–15, bản SHA256 `6c160949…`, ba lượt: đối chiếu frame gối 9; rà camera và LiDAR frame 9–15; kiểm frame 15 và E01–E05. Không có yêu cầu sửa bổ sung tại thời điểm kiểm.
-  - Pedestrian `gid` 6, f5 (lơ lửng): hạ 0,18 m, giữ kích thước. Góc Side thiếu điểm mặt đường ngay dưới chân; đối chiếu Front không thấy khoảng hở rõ nên giữ vị trí đã chỉnh.
+  - Pedestrian `gid` 6, f5 (lơ lửng): hạ đáy cuboid 0,18 m; chiều cao thay đổi từ 1,53 m thành 1,77 m. Góc Side thiếu điểm mặt đường ngay dưới chân; đối chiếu Front không thấy khoảng hở rõ nên giữ vị trí đã chỉnh.
   - Car `gid` 2, f6 (dài 4,20 m): chỉnh về 3,49 × 1,65 × 1,49 m.
   - Van `gid` 15: áp dụng 4,61 × 2,10 × 2,00 m theo E01.
   - Pedestrian `gid` 9: nối khối f4 còn rời, Track đủ f4–9.
@@ -41,7 +41,7 @@
   - `gid` 11: chưa xác nhận đủ điều kiện LiDAR ở f5–9.
   - `gid` 19: chưa tách chắc điểm của xe khỏi cụm lân cận.
   - `gid` 18: giữ nguyên Track; chênh lệch số điểm LiDAR giữa các thành viên chưa giải quyết.
-  - Một số Track còn biến thiên kích thước giữa các frame.
+  - Kích thước: Car, Van và Cyclist nhất quán trong mỗi Track; Pedestrian có chiều cao nhất quán, chiều dài và chiều rộng chênh lệch không quá 0,2 m, nằm trong dung sai guideline.
   - Bàn giao Phase 2 trễ so với hạn 23:50.
 
 - **Sử dụng AI:**
