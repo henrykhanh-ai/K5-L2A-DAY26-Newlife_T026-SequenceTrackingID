@@ -55,7 +55,7 @@
 - Bản gốc cá nhân:
   - `nop_bai/p1/goc/2.json` (commit `0ade7c6` của Khánh), SHA256 `e5a91c350de5511504ecdd40831514a1a0afa22a729ed680b7d5e4ca86d658d0`
   - `nop_bai/p2/goc/2.json` (commit `0988d8d`, push ngày 13/12, sau hạn), SHA256 `2b6fe9a8a23db7f2b929369c1789c34dff9f917c7c3fea2da8a4ef9592e845ed`
-- Bản sau sửa: `nop_bai/p1/2.json` (giống hệt bản gốc, không sửa sau khoá); `nop_bai/p2/2.json` (chưa push)
+- Bản sau sửa: `nop_bai/p1/2.json` (giống hệt bản gốc, không sửa sau khoá); `nop_bai/p2/2.json` (commit `39778ac`), SHA256 `3ab7c6763dfa6dacc37da7c6158c0c0f278a8235ff85656db761a4943afd89f8`
 - Ghi nhận khác: `QUYET_DINH.md` (`65cbd21` đến `ad160c2`); `KIEM_CHEO.md` (`b1665d9`, `2f6def5`, `706000b`, `a635148`); `SO_ID.csv`; đã nộp URL repository trên LMS.
 
 ## 5. Tự đánh giá và bài học rút ra
