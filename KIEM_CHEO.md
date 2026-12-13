@@ -22,3 +22,9 @@
 | 2 | An → Loan | 4–9 | Car đậu xa, gid 19 (x≈31,9, y≈6,3) | An báo Loan chưa gán | Chưa đủ bằng chứng LiDAR để kết luận; chưa sửa |
 | 2 | An → Loan | 8–9 | Car gid 18 | An báo chỉ còn khoảng 5–6 điểm LiDAR | Chưa đủ bằng chứng LiDAR để kết luận; giữ nguyên |
 | 2 | Loan tự rà → Loan | 4 | Pedestrian gid 9 | Khối f4 còn rời, chưa nối | Đã nối: một Track f4–9 (commit 39778ac) |
+| 2 | Khánh → Loan | 4 (gối) | Pedestrian gid 10 (x≈12,7; y≈−8,3) và Car gid 18 (x≈40,1; y≈5,9) | Chỉ P2 Khánh gán hai vật tại frame gối | Nhóm chốt giữ gid 10 và 18 theo bản Khánh; frame 4 thuộc khúc Khánh. CSV còn báo chênh hiện diện vì bản Loan không có hai vật |
+| P2 | Khánh → Loan | 4 | Cyclist gid 1 | Kích thước lệch: Khánh 1,287 × 0,851 × 1,802 m; Loan 1,800 × 0,700 × 1,700 m | Nhóm chốt theo thông số Loan (E06); Khánh đã cập nhật `p2/1.json`, ghép hiện không báo lệch kích thước |
+| P2 | Khánh → Loan | 4 | Pedestrian gid 16 | Chiều cao lệch: Khánh 1,524 m; Loan 1,800 m | Nhóm chốt theo thông số Loan (E06); Khánh đã cập nhật `p2/1.json`, ghép hiện không báo lệch kích thước |
+| P2 | Khánh → Loan | 4 | Pedestrian gid 14 | Chiều cao lệch: Khánh 1,811 m; Loan 1,550 m | Nhóm chốt theo thông số Loan (E06); Khánh đã cập nhật `p2/1.json`, ghép hiện không báo lệch kích thước |
+| P2 | An → Quân | 15 | Pedestrian gid 12 (x≈30,7; y≈−3,4) | Chiều dài lệch: An 0,660 m; Quân 0,812 m | Đã sửa theo chuẩn An; backup 13/12 xác nhận f15 = 0,660 m |
+| P2 | An → Quân | 15 | Pedestrian gid 16 (x≈24,4; y≈8,8) | Chiều dài lệch: An 0,720 m; Quân 0,909 m | Đã sửa theo chuẩn An; backup 13/12 xác nhận f15–18 = 0,720 m |

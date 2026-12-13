@@ -46,5 +46,5 @@ Báo cáo riêng của từng thành viên nằm trong `report/team/`.
 
 - **STT & khúc phụ trách:** 4, frame 15–24
 - **Vai trò:** QC (kiêm viết báo cáo & kiểm hướng/kích thước)
-- **Phần việc cụ thể:** ...
+- **Phần việc cụ thể:** Chỉnh thủ công kích thước và keyframe của Pedestrian gid 12 (0,66 m) và gid 16 (0,72 m) trong khúc frame 15–24 sau khi kiểm chéo với An.
 - **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, báo cáo `report/team/2A202603035_NguyenVietQuan.md`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
