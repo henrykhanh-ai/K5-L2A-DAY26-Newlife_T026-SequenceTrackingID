@@ -25,7 +25,7 @@ Ghi số dòng trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần ghép �
 
 | Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
 |---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | *(chờ ghép Phase 1)* | *(chờ ghép Phase 1)* | *(chờ ghép Phase 1)* |
+| Phase 1 (`khac_biet_p1.csv`) | 22 | 21 (khác biệt máy còn trong nguồn ở frame gối; bản ghép lấy khúc theo người phụ trách) | Lệch kích thước quá 15% (16/21 dòng hiện tại) |
 | Phase 2 (`khac_biet_p2.csv`) | 7 | 2 (đã chốt giữ gid 10 và 18 theo bản Khánh ở f4) | Chênh hiện diện ở frame gối; không còn lệch gid hoặc kích thước tại f4 và f9 |
 
 ## 4. Ba ca khó nhất
