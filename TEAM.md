@@ -39,7 +39,7 @@ Báo cáo riêng của từng thành viên nằm trong `report/team/`.
 
 - **STT & khúc phụ trách:** 3, frame 9–15
 - **Vai trò:** Giữ sổ ID
-- **Phần việc cụ thể:** ...
+- **Phần việc cụ thể:** Gán và tự kiểm khúc frame 9–15 (Phase 1, Phase 2); giữ sổ ID SO_ID.csv cho cả chuỗi và nối gid qua hai frame gối 9 và 15; kiểm chéo khúc của Quân, đo lại kích thước trên LiDAR để chốt các quyết định E01–E05.
 - **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, báo cáo `report/team/2A202603094_NguyenThiThuyAn.md`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
 ### NguyenVietQuan-2A202603035
